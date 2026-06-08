@@ -1,0 +1,3 @@
+O principal produto da TechBrasil é o Assistente IA Pro.
+Custa R$ 500 por mês e inclui: chatbots, análise de sentimentos e RAG.
+Mais de 200 empresas usam nosso produto.
